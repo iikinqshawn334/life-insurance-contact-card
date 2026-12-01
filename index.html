@@ -3,16 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rushawn Johnson | Life Insurance Agent</title>
-  <meta name="theme-color" content="#102a43">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Rushawn Johnson | My Last Option</title>
   <style>
     :root {
-      color-scheme: light;
-      --navy: #102a43;
-      --blue: #176b87;
-      --pale: #f1f7f8;
-      --ink: #203040;
-      --muted: #5d6b78;
+      color-scheme: dark;
+      --gold: #d9ad33;
+      --gold-light: #f1cf62;
+      --ink: #10131a;
+      --muted: #bbbfd0;
     }
 
     * { box-sizing: border-box; }
@@ -22,56 +21,78 @@
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 24px;
-      background: linear-gradient(145deg, #e9f2f4, #f8fafc 55%, #e8f0f5);
-      color: var(--ink);
+      padding: 24px 16px;
+      background:
+        radial-gradient(circle at top, #34384d 0, #171a24 42%, #090b10 100%);
+      color: white;
       font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
     main {
       width: min(100%, 440px);
       overflow: hidden;
+      border: 1px solid #f1cf6233;
       border-radius: 24px;
-      background: white;
-      box-shadow: 0 18px 55px #102a431c;
+      background: #10131a;
+      box-shadow: 0 22px 70px #0009;
     }
 
-    header {
-      padding: 34px 28px 28px;
-      background: var(--navy);
-      color: white;
-      text-align: center;
+    .cover {
+      position: relative;
+      height: 250px;
+      background:
+        linear-gradient(180deg, transparent 55%, #10131a 100%),
+        url("my-last-option.jpg") center / cover no-repeat;
     }
 
-    .avatar {
-      display: grid;
-      width: 82px;
-      height: 82px;
-      margin: 0 auto 16px;
-      place-items: center;
-      border: 2px solid #ffffff80;
+    .portrait-wrap {
+      position: relative;
+      height: 74px;
+    }
+
+    .portrait {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 132px;
+      height: 132px;
+      transform: translateX(-50%);
+      border: 5px solid #10131a;
       border-radius: 50%;
-      background: #ffffff1a;
-      font-size: 28px;
-      font-weight: 700;
+      object-fit: cover;
+      object-position: center 20%;
+      box-shadow: 0 10px 28px #0008;
+    }
+
+    .profile {
+      padding: 74px 24px 26px;
+      text-align: center;
     }
 
     h1 {
       margin: 0;
-      font-size: 1.65rem;
-      line-height: 1.2;
+      color: white;
+      font-size: 1.75rem;
+      line-height: 1.15;
     }
 
-    header p {
+    .brand {
       margin: 8px 0 0;
-      color: #dce8ee;
+      color: var(--gold-light);
+      font-weight: 800;
+      letter-spacing: .05em;
+      text-transform: uppercase;
     }
 
-    .content { padding: 26px 28px 28px; }
+    .role {
+      margin: 5px 0 0;
+      color: var(--muted);
+    }
 
     .intro {
-      margin: 0 0 20px;
-      text-align: center;
+      max-width: 350px;
+      margin: 18px auto 20px;
+      color: #dde0e9;
     }
 
     .actions {
@@ -81,46 +102,47 @@
 
     .button {
       display: flex;
-      min-height: 50px;
+      min-height: 52px;
       align-items: center;
       justify-content: center;
       padding: 12px 16px;
-      border: 1px solid #d5e0e5;
+      border: 1px solid #f1cf6259;
       border-radius: 12px;
-      background: white;
-      color: var(--navy);
+      background: #1a1e28;
+      color: white;
       font: inherit;
-      font-weight: 650;
+      font-weight: 750;
       text-align: center;
       text-decoration: none;
       cursor: pointer;
     }
 
     .button.primary {
-      border-color: var(--blue);
-      background: var(--blue);
-      color: white;
+      border: 0;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #16140d;
     }
 
-    .button:hover { filter: brightness(.97); }
+    .button:hover { filter: brightness(1.08); }
 
     .button:focus-visible {
-      outline: 3px solid #65b8d0;
+      outline: 3px solid #f1cf62;
       outline-offset: 3px;
     }
 
     .disclosure {
-      margin: 22px 0 0;
+      margin: 20px 0 0;
       padding: 13px;
+      border: 1px solid #ffffff12;
       border-radius: 10px;
-      background: var(--pale);
+      background: #0b0d12;
       color: var(--muted);
-      font-size: .82rem;
+      font-size: .78rem;
     }
 
     footer {
-      padding: 0 28px 24px;
-      color: var(--muted);
+      padding: 0 24px 24px;
+      color: #9297a8;
       font-size: .78rem;
       text-align: center;
     }
@@ -128,34 +150,56 @@
 </head>
 <body>
   <main>
-    <header>
-      <div class="avatar" aria-hidden="true">RJ</div>
-      <h1>Rushawn Johnson</h1>
-      <p>Licensed Life Insurance Agent</p>
-    </header>
+    <div class="cover" role="img" aria-label="My Last Option brand"></div>
 
-    <section class="content">
+    <div class="portrait-wrap">
+      <img
+        class="portrait"
+        src="rushawn-johnson.jpg"
+        alt="Rushawn Johnson"
+      >
+    </div>
+
+    <section class="profile">
+      <h1>Rushawn Johnson</h1>
+      <p class="brand">My Last Option</p>
+      <p class="role">Licensed Life Insurance Agent · Primerica</p>
+
       <p class="intro">
-        Have questions about life insurance? Get in touch and we can discuss
-        your options.
+        Ready to discuss your protection options? Schedule a convenient
+        appointment or contact me directly.
       </p>
 
-      <nav class="actions" aria-label="Contact and sharing options">
-        <a class="button primary" href="tel:+17862027827">Call me</a>
-        <a class="button" href="mailto:johnson.rushawn334@yahoo.com">Email me</a>
-        <button class="button" id="saveContact" type="button">Save my contact</button>
-        <button class="button" id="sharePage" type="button">Share this page</button>
+      <nav class="actions" aria-label="Contact and booking options">
+        <a
+          class="button primary"
+          href="https://tally.so/r/5BDA0b"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Book an appointment
+        </a>
+        <a class="button" href="tel:+17862027827">Call me</a>
+        <a class="button" href="mailto:johnson.rushawn334@yahoo.com">
+          Email me
+        </a>
+        <button class="button" id="saveContact" type="button">
+          Save my contact
+        </button>
+        <button class="button" id="sharePage" type="button">
+          Share this page
+        </button>
       </nav>
 
       <p class="disclosure">
-        This page is for general information only and is not a contract or a
-        guarantee of coverage or premiums. Any policy, benefit, and premium
-        depends on the specific contract and eligibility requirements.
+        This page provides general information only and is not a contract or
+        guarantee of coverage or premiums. Coverage, benefits, and premiums
+        depend on the specific policy and eligibility requirements.
       </p>
     </section>
 
     <footer>
-      Primerica · District Leader
+      Primerica · District Leader for License Details
     </footer>
   </main>
 
@@ -188,10 +232,13 @@
         "END:VCARD"
       ].join("\r\n");
 
-      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const blob = new Blob([vcard], {
+        type: "text/vcard;charset=utf-8"
+      });
+
       const link = document.createElement("a");
       link.href = URL.createObjectURL(blob);
-      link.download = "Rushawn Johnson.vcf";
+      link.download = "Rushawn-Johnson.vcf";
       document.body.appendChild(link);
       link.click();
       link.remove();
@@ -200,8 +247,8 @@
 
     document.getElementById("sharePage").addEventListener("click", async () => {
       const shareData = {
-        title: "Rushawn Johnson | Life Insurance Agent",
-        text: "Get in touch with Rushawn Johnson.",
+        title: "Rushawn Johnson | My Last Option",
+        text: "Contact Rushawn Johnson or book an appointment.",
         url: window.location.href
       };
 
@@ -210,7 +257,7 @@
           await navigator.share(shareData);
         } else {
           await navigator.clipboard.writeText(window.location.href);
-          alert("Page link copied. You can paste it into a social post or message.");
+          alert("Page link copied. Paste it into a social post or message.");
         }
       } catch (error) {
         if (error.name !== "AbortError") {
