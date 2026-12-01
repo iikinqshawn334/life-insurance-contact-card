@@ -37,13 +37,18 @@
       box-shadow: 0 22px 70px #0009;
     }
 
-    .cover {
-      position: relative;
-      height: 250px;
-      background:
-        linear-gradient(180deg, transparent 55%, #10131a 100%),
-        url("my-last-option.jpg.png") center / cover no-repeat;
-    }
+   .cover {
+  position: relative;
+  height: 165px;
+  background:
+    linear-gradient(180deg, transparent 55%, #10131a 100%),
+    url("my-last-option.jpg") center / contain no-repeat;
+}
+
+.portrait-wrap {
+  position: relative;
+  height: 58px;
+}
 
     .portrait-wrap {
       position: relative;
@@ -51,23 +56,23 @@
     }
 
     .portrait {
-      position: absolute;
-      left: 50%;
-      bottom: 0;
-      width: 132px;
-      height: 132px;
-      transform: translateX(-50%);
-      border: 5px solid #10131a;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 20%;
-      box-shadow: 0 10px 28px #0008;
-    }
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 118px;
+  height: 118px;
+  transform: translateX(-50%);
+  border: 5px solid #10131a;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  box-shadow: 0 10px 28px #0008;
+}
 
     .profile {
-      padding: 74px 24px 26px;
-      text-align: center;
-    }
+  padding: 58px 24px 26px;
+  text-align: center;
+}
 
     h1 {
       margin: 0;
