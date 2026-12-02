@@ -38,23 +38,23 @@
     }
 
  .cover {
-  position: relative;
   height: 165px;
-  background:
-    linear-gradient(180deg, transparent 55%, #10131a 100%),
-    url("my-last-option.jpg.png") center center / contain no-repeat,
-    #10131a;
+  display: grid;
+  place-items: center;
+  background: #10131a;
+}
+
+.brand-emblem {
+  display: block;
+  width: 220px;
+  height: 155px;
+  object-fit: contain;
 }
 
 .portrait-wrap {
   position: relative;
   height: 58px;
 }
-
-    .portrait-wrap {
-      position: relative;
-      height: 74px;
-    }
 
     .portrait {
   position: absolute;
@@ -156,8 +156,13 @@
 </head>
 <body>
   <main>
-    <div class="cover" role="img" aria-label="My Last Option brand"></div>
-
+<div class="cover">
+  <img
+    class="brand-emblem"
+    src="my-last-option.jpg.png"
+    alt="My Last Option"
+  >
+</div>
     <div class="portrait-wrap">
       <img
         class="portrait"
@@ -205,7 +210,7 @@
     </section>
 
     <footer>
-      Primerica · District Leader for License Details
+      Primerica · District Leader 
     </footer>
   </main>
 
